@@ -7,6 +7,7 @@
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks?style=flat-square&logo=github" alt="GitHub Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🚀 Awesome Git-Integrated Data Notebooks
@@ -107,11 +108,15 @@ The sector is **highly fragmented** rather than winner-take-all: hyperscalers (M
 
 ---
 
-## ⭐ Star History
+## 💖 Support
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&Timeline" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Git-Integrated-Data-Notebooks_growth.svg">
-    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Git-Integrated-Data-Notebooks_growth.svg">
-  </picture>
-</a>
+Thank you for exploring **Awesome Git-Integrated Data Notebooks**! If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your data science & engineering community
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+---
+
+##  Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&type=date&legend=top-left)
