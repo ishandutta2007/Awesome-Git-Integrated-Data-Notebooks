@@ -277,3 +277,12 @@ Star the repo if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Git-integrated data notebooks must enforce secret scanning and output stripping to prevent accidental commits of API keys, credentials, or sensitive PII in cell outputs.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Git-Integrated-Data-Notebooks_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Git-Integrated-Data-Notebooks_growth.svg">
+  </picture>
+</a>
