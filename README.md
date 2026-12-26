@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Git Folders (Repos)](https://databricks.com)**  
-
-  Native workspace Git integration in Databricks enabling branch management, pull request reviews, CI/CD job orchestration, and `.py`/`.ipynb` notebook synchronization.
-
-
-
-- **[GitHub (Codespaces & Rich Notebook Diffs)](https://github.com)**  
-
-  Industry-standard developer platform featuring native rich Jupyter notebook rendering, visual cell diffs, GitHub Actions CI/CD execution, and cloud Codespaces environments.
-
-
-
-- **[GitLab](https://gitlab.com)**  
-
-  Integrated DevSecOps platform offering cleaner markdown-backed Jupyter notebook diffs, built-in CI/CD pipelines for automated notebook testing, and container registries.
-
-
-
-- **[Bitbucket](https://bitbucket.org)**  
-
-  Atlassian's Git repository management service with pull request workflows, Bitbucket Pipelines automation, and Jira integration for data science teams.
-
-
-
-- **[Azure DevOps](https://microsoft.com)**  
-
-  Microsoft's enterprise Git hosting and CI/CD suite integrating seamlessly with Azure Machine Learning, Microsoft Fabric notebooks, and automated release pipelines.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative SQL, Python, and R data workspace featuring built-in version history, two-way GitHub/GitLab repository sync, and interactive data app publishing.
-
-
-
-- **[Deepnote](https://deepnote.com)**  
-
-  Cloud-native collaborative data science notebook supporting real-time multiplayer editing, GitHub/GitLab commit & push integration, and scheduled cloud jobs.
-
-
-
-- **[dbt Cloud](https://getdbt.com)**  
-
-  Managed analytics engineering platform built around Git-backed SQL/Python transformations, automated CI pull-request checks, and interactive data exploration.
-
-
-
-- **[Posit Connect](https://posit.co)**  
-
-  Enterprise publishing platform deploying Git-backed Jupyter, Quarto, R Markdown, Streamlit, and Shiny notebooks directly from version control on commit or schedule.
-
-
-
-- **[Mode (ThoughtSpot)](https://mode.com)**  
-
-  Collaborative BI and SQL/Python/R notebook platform offering GitHub integration to sync report definitions, queries, and versioned analytics code.
+| Platform | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Databricks Git Folders (Repos)](https://databricks.com)** | Native workspace Git integration in Databricks enabling branch management, pull request reviews, CI/CD job orchestration, and `.py`/`.ipynb` notebook synchronization. | Starts at **$0.07–$0.15/DBU** (ML/Jobs) and **$0.40+/DBU** (All-Purpose interactive compute) | **Free Edition:** Forever free for learning; serverless notebooks only, 1× 2X-Small SQL warehouse, max 5 concurrent job tasks. **Free Trial:** 28-day trial with ~$400 in platform credits. |
+| **[GitHub (Codespaces & Rich Notebook Diffs)](https://github.com)** | Industry-standard developer platform featuring native rich Jupyter notebook rendering, visual cell diffs, GitHub Actions CI/CD execution, and cloud Codespaces environments. | **Team:** **$4/user/month** (3,000 Actions min/mo, 2 GB Packages storage, Codespaces access) | **Free Forever:** Unlimited public/private repos, **2,000 Actions min/month** (private repos), 500 MB Packages storage, **120 Codespaces core-hours + 15 GB storage/month** (personal accounts). |
+| **[GitLab](https://gitlab.com)** | Integrated DevSecOps platform offering cleaner markdown-backed Jupyter notebook diffs, built-in CI/CD pipelines for automated notebook testing, and container registries. | **Premium:** **$29/user/month** (billed annually; 10,000 CI/CD min/mo, 500 GiB storage/project) | **Free Forever:** Max **5 users per top-level group**, **400 CI/CD compute minutes/month**, **10 GiB storage/project**. |
+| **[Bitbucket](https://bitbucket.org)** | Atlassian's Git repository management service with pull request workflows, Bitbucket Pipelines automation, and Jira integration for data science teams. | **Standard:** **$3.65/user/month** (unlimited users, 2,500 build min/mo) | **Free Forever:** Up to **5 users**, unlimited private/public repos, **50 build minutes/month**, **1 GB workspace storage**. |
+| **[Azure DevOps](https://microsoft.com)** | Microsoft's enterprise Git hosting and CI/CD suite integrating seamlessly with Azure Machine Learning, Microsoft Fabric notebooks, and automated release pipelines. | **Basic:** **$6/user/month** (starting from the 6th user) | **Free Forever:** **First 5 Basic users free** + unlimited free Stakeholders; **1,800 Microsoft-hosted CI/CD min/month** (1 parallel job) + **2 GiB Azure Artifacts storage**. |
+| **[Hex](https://hex.tech)** | Collaborative SQL, Python, and R data workspace featuring built-in version history, two-way GitHub/GitLab repository sync, and interactive data app publishing. | **Professional:** **$36/editor/month** (30-day history, Medium compute); **Team:** **$75/editor/month** (adds GitHub sync) | **Community (Free Forever):** Up to **3 project authors**, **7-day version history**, small compute profiles, up to **5 published apps**. |
+| **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data science notebook supporting real-time multiplayer editing, GitHub/GitLab commit & push integration, and scheduled cloud jobs. | **Team:** **$39/editor/month** (billed annually) or **$49/editor/month** (monthly); viewers free | **Free Forever:** Up to **3 editors** (unlimited viewers), **5 projects max**, unlimited Basic machines (5 GB RAM, 2 vCPU), **7-day revision history**. |
+| **[dbt Cloud](https://getdbt.com)** | Managed analytics engineering platform built around Git-backed SQL/Python transformations, automated CI pull-request checks, and interactive data exploration. | **Starter:** **$100/user/month** (up to 5 developer seats, 15,000 model builds/mo, 1 project) | **Developer (Free Forever):** **1 developer seat**, **1 project**, up to **3,000 successful model builds/month** (Semantic Layer excluded). |
+| **[Posit Connect](https://posit.co)** | Enterprise publishing platform deploying Git-backed Jupyter, Quarto, R Markdown, Streamlit, and Shiny notebooks directly from version control on commit or schedule. | **Connect Cloud Basic:** **$19/month** (8 GB RAM, 2 CPUs, 100 credits, 25 apps); **Advanced:** **$249/mo** (5 seats) | **Connect Cloud Free:** Forever free with **4 GB RAM, 1 CPU, 20 monthly usage credits**. **Self-Hosted Enterprise:** **30-day full-feature free trial**. |
+| **[Mode (ThoughtSpot)](https://mode.com)** | Collaborative BI and SQL/Python/R notebook platform offering GitHub integration to sync report definitions, queries, and versioned analytics code. | **ThoughtSpot Essentials:** **$25/user/month** (billed annually, 5–50 users, 25M rows) or **$0.10/credit** | **Mode Studio (Free Forever):** Up to **3 users**, SQL/Python/R support, private DB connections. **Paid Tiers:** **14-day free trial** (no credit card required). |
 
 
 
