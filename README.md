@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks?style=flat-square&logo=github" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks?style=flat-square&logo=github" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Git-Integrated-Data-Notebooks/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,33 +59,33 @@ The sector is **highly fragmented** rather than winner-take-all: hyperscalers (M
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Next-generation reactive Python notebook stored as pure, Git-friendly `.py` files with zero hidden state, built-in SQL cells, and instant deployment as web apps.
 
-- **[Jupytext](https://github.com/mwouts/jupytext)** [![GitHub stars](https://img.shields.io/github/stars/mwouts/jupytext?style=social&color=white)](https://github.com/mwouts/jupytext/stargazers)  
+- **[Jupytext](https://github.com/mwouts/jupytext)** [![GitHub_Stars](https://img.shields.io/github/stars/mwouts/jupytext?style=social&color=white)](https://github.com/mwouts/jupytext/stargazers)  
   Essential open-source Jupyter plugin that pairs `.ipynb` files with clean plain-text `.py`, `.md`, or `.qmd` scripts for effortless Git diffing, merging, and IDE editing.
 
-- **[Papermill](https://github.com/nteract/papermill)** [![GitHub stars](https://img.shields.io/github/stars/nteract/papermill?style=social&color=white)](https://github.com/nteract/papermill/stargazers)  
+- **[Papermill](https://github.com/nteract/papermill)** [![GitHub_Stars](https://img.shields.io/github/stars/nteract/papermill?style=social&color=white)](https://github.com/nteract/papermill/stargazers)  
   Tool for parameterizing, executing, and analyzing Jupyter notebooks in automated CI/CD pipelines and scheduled workflows.
 
-- **[Quarto](https://github.com/quarto-dev/quarto-cli)** [![GitHub stars](https://img.shields.io/github/stars/quarto-dev/quarto-cli?style=social&color=white)](https://github.com/quarto-dev/quarto-cli/stargazers)  
+- **[Quarto](https://github.com/quarto-dev/quarto-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/quarto-dev/quarto-cli?style=social&color=white)](https://github.com/quarto-dev/quarto-cli/stargazers)  
   Open-source scientific and technical publishing system turning plain-text `.qmd` Markdown and Jupyter notebooks into reproducible reports, websites, and presentations via Git.
 
-- **[Pluto.jl](https://github.com/fonsp/Pluto.jl)** [![GitHub stars](https://img.shields.io/github/stars/fonsp/Pluto.jl?style=social&color=white)](https://github.com/fonsp/Pluto.jl/stargazers)  
+- **[Pluto.jl](https://github.com/fonsp/Pluto.jl)** [![GitHub_Stars](https://img.shields.io/github/stars/fonsp/Pluto.jl?style=social&color=white)](https://github.com/fonsp/Pluto.jl/stargazers)  
   Lightweight, reactive notebook environment for Julia where notebooks are saved as pure, deterministic, version-controllable `.jl` scripts.
 
-- **[Jupyter Book](https://github.com/executablebooks/jupyter-book)** [![GitHub stars](https://img.shields.io/github/stars/executablebooks/jupyter-book?style=social&color=white)](https://github.com/executablebooks/jupyter-book/stargazers)  
+- **[Jupyter Book](https://github.com/executablebooks/jupyter-book)** [![GitHub_Stars](https://img.shields.io/github/stars/executablebooks/jupyter-book?style=social&color=white)](https://github.com/executablebooks/jupyter-book/stargazers)  
   Open-source tool for building publication-quality computational books and documentation directly from Git-hosted Jupyter notebooks and MyST Markdown.
 
-- **[nbdime (Jupyter Notebook Diff and Merge)](https://github.com/jupyter/nbdime)** [![GitHub stars](https://img.shields.io/github/stars/jupyter/nbdime?style=social&color=white)](https://github.com/jupyter/nbdime/stargazers)  
+- **[nbdime (Jupyter Notebook Diff and Merge)](https://github.com/jupyter/nbdime)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyter/nbdime?style=social&color=white)](https://github.com/jupyter/nbdime/stargazers)  
   Official Jupyter tool providing content-aware semantic diffing and three-way merging for `.ipynb` notebooks in both terminal CLI and web UI views.
 
-- **[nbconvert](https://github.com/jupyter/nbconvert)** [![GitHub stars](https://img.shields.io/github/stars/jupyter/nbconvert?style=social&color=white)](https://github.com/jupyter/nbconvert/stargazers)  
+- **[nbconvert](https://github.com/jupyter/nbconvert)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyter/nbconvert?style=social&color=white)](https://github.com/jupyter/nbconvert/stargazers)  
   Official Jupyter utility for converting `.ipynb` notebooks into clean `.py` scripts, HTML, PDF, and Markdown artifacts in Git CI/CD pipelines.
 
-- **[JupyterLab Git (`jupyterlab-git`)](https://github.com/jupyterlab/jupyterlab-git)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab-git?style=social&color=white)](https://github.com/jupyterlab/jupyterlab-git/stargazers)  
+- **[JupyterLab Git (`jupyterlab-git`)](https://github.com/jupyterlab/jupyterlab-git)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab-git?style=social&color=white)](https://github.com/jupyterlab/jupyterlab-git/stargazers)  
   Official JupyterLab extension providing a full graphical Git client inside the notebook interface for staging, committing, branching, visual diffing, and pushing.
 
 ---
@@ -120,3 +120,12 @@ Thank you for exploring **Awesome Git-Integrated Data Notebooks**! If you find t
 
 ##  Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&type=date&legend=top-left)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Git-Integrated-Data-Notebooks&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Git-Integrated-Data-Notebooks_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Git-Integrated-Data-Notebooks_growth.svg">
+  </picture>
+</a>
